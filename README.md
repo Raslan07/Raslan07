@@ -12,9 +12,9 @@ I'm a Computer Science student at the University of Alexandria passionate about 
 ### 🚀 Featured Projects
 
 - **[help-me-learn](https://github.com/Raslan07/help-me-learn)** ![stars](https://img.shields.io/github/stars/Raslan07/help-me-learn?style=flat-square&color=0891b2&label=stars) — An AI learning skill designed to help both ADHD and neurotypical students learn more effectively.
-- **[Foreign-exchange-currency](https://github.com/Raslan07/Foreign-exchange-currency)** ![stars](https://img.shields.io/github/stars/Raslan07/Foreign-exchange-currency?style=flat-square&color=0891b2&label=stars) — Currency conversion and foreign exchange application.
+- **[Foreign-exchange-currency-converter](https://github.com/Raslan07/Foreign-exchange-currency-converter)** ![stars](https://img.shields.io/github/stars/Raslan07/Foreign-exchange-currency-converter?style=flat-square&color=0891b2&label=stars) — Currency conversion and foreign exchange application.
 - **[codecrafters-shell-cpp](https://github.com/Raslan07/codecrafters-shell-cpp)** ![stars](https://img.shields.io/github/stars/Raslan07/codecrafters-shell-cpp?style=flat-square&color=0891b2&label=stars) — A custom command-line shell built from scratch in C++.
-- **[RAG App from Scratch](https://github.com/Raslan07?tab=repositories)** — A Retrieval-Augmented Generation (RAG) application built from the ground up.
+- **[RAG App from Scratch](https://github.com/Raslan07/RAG-App)** ![stars](https://img.shields.io/github/stars/Raslan07/RAG-App?style=flat-square&color=0891b2&label=stars) — A Retrieval-Augmented Generation (RAG) application built from the ground up.
 
 ---
 
