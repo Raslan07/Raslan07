@@ -36,7 +36,7 @@ I'm a Computer Science student at the University of Alexandria passionate about 
 
 <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
   <a href="https://linkedin.com/in/mostafa-hussin-145414347"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn"/></a>
-  <a href="https://my-portfolio-two-dusky-97.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://my-portfolio-alpha-sepia-50.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:mostafahissn313@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
